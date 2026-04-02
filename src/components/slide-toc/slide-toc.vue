@@ -410,7 +410,7 @@ import {
     TextPanel,
     VideoPanel
 } from '@/definitions';
-import cloneDeep from 'clone-deep';
+import { cloneDeep } from 'es-toolkit/object';
 import { VueFinalModal } from 'vue-final-modal';
 import { useEditorStore } from '@/stores/editorStore';
 import { VueSpinnerOval } from 'vue3-spinners';
